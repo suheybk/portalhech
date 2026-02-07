@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-parchment text-ink font-serif antialiased;
+  }
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100vh;
+  z-index: 10;
+}
